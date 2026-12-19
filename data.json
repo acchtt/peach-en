@@ -4272,6 +4272,19 @@
       "song_id": "6820422075",
       "verification": "official-apple-rss",
       "note": "Apple Music KR Top Songs RSS feed rank, captured during collection. Timestamp is NOT an hourly chart publication period."
+    },
+    {
+      "track_id": "looks-can-kill",
+      "chart_id": "apple-music-kr-top-songs",
+      "rank": 45,
+      "movement": null,
+      "collected_at": "2026-12-19T11:04:26+09:00",
+      "feed_updated_at": "2026-12-19T11:04:26+09:00",
+      "source_url": "https://rss.applemarketingtools.com/api/v2/kr/music/most-played/100/songs.json",
+      "song_url": "https://music.apple.com/kr/album/looks-can-kill/6820421860?i=6820422075",
+      "song_id": "6820422075",
+      "verification": "official-apple-rss",
+      "note": "Apple Music KR Top Songs RSS feed rank, captured during collection. Timestamp is NOT an hourly chart publication period."
     }
   ],
   "streaming": [
@@ -5892,6 +5905,16 @@
       "video_id": "rsNhWkC4neE",
       "value": 34873260,
       "collected_at": "2026-12-19T07:44:01+09:00",
+      "source_url": "https://www.youtube.com/watch?v=rsNhWkC4neE",
+      "verification": "youtube-data-api-v3"
+    },
+    {
+      "track_id": "looks-can-kill",
+      "platform": "YouTube",
+      "metric": "view_count",
+      "video_id": "rsNhWkC4neE",
+      "value": 34908303,
+      "collected_at": "2026-12-19T11:04:25+09:00",
       "source_url": "https://www.youtube.com/watch?v=rsNhWkC4neE",
       "verification": "youtube-data-api-v3"
     }
